@@ -1,0 +1,89 @@
+{
+  "status": true,
+  "type": "audio_radio",
+  "app_name": "Sachkhand Kirtan",
+  "updated_on": "2026-02-27",
+  "total_radios": 10,
+  "radios": [
+    {
+      "id": 1,
+      "name": "Akath Katha – Amritsar",
+      "category": "Gurbani Katha",
+      "location": "Amritsar, India",
+      "language": "Punjabi",
+      "stream_url": "https://cast1.asurahosting.com/proxy/akath/stream"
+    },
+    {
+      "id": 2,
+      "name": "Sarab Sanjhi Gurbani 24x7",
+      "category": "Gurbani",
+      "location": "Berlin, Germany",
+      "language": "Punjabi",
+      "stream_url": "https://live.deshpunjab.net:8443/stream"
+    },
+    {
+      "id": 3,
+      "name": "Ehnis Naad Radio",
+      "category": "Gurbani",
+      "location": "New Delhi, India",
+      "language": "Punjabi",
+      "stream_url": "https://stream.zeno.fm/srmephm9bm8uv"
+    },
+    {
+      "id": 4,
+      "name": "Radio Dhadrianwale 24x7",
+      "category": "Gurbani Katha",
+      "location": "India",
+      "language": "Punjabi",
+      "stream_url": "https://stream.zeno.fm/y5y59fwptqruv"
+    },
+    {
+      "id": 5,
+      "name": "Sukhmani Sahib 24x7",
+      "category": "Path",
+      "location": "Global",
+      "language": "Punjabi",
+      "stream_url": "https://stream.zeno.fm/k25ew3ym46duv"
+    },
+    {
+      "id": 6,
+      "name": "GS Radio – Amritsar",
+      "category": "Gurbani",
+      "location": "Amritsar, India",
+      "language": "Punjabi",
+      "stream_url": "https://stream.zeno.fm/su7sd7zbkgutv"
+    },
+    {
+      "id": 7,
+      "name": "Darbar Sahib Radio – UK",
+      "category": "Live Kirtan",
+      "location": "United Kingdom",
+      "language": "Punjabi",
+      "stream_url": "https://s6.autopo.st/proxy/darbarsahibradio_out?mp=/stream"
+    },
+    {
+      "id": 8,
+      "name": "Jawaddi Taksal",
+      "category": "Gurbani",
+      "location": "India",
+      "language": "Punjabi",
+      "stream_url": "http://akalmultimedia.net:8000/jawadditaksal"
+    },
+    {
+      "id": 9,
+      "name": "SGPC Live Kirtan",
+      "category": "Live Kirtan",
+      "location": "Amritsar, India",
+      "language": "Punjabi",
+      "stream_url": "https://live.sgpc.net:8443/"
+    },
+    {
+      "id": 10,
+      "name": "Sri Harimandir Sahib – SikhNet",
+      "category": "Live Kirtan",
+      "location": "Amritsar, India",
+      "language": "Punjabi",
+      "stream_url": "https://radio.sikhnet.com/proxy/channel9/live"
+    }
+  ]
+}
